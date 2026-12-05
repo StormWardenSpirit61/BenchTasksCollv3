@@ -1,1 +1,1 @@
-Groundtruth workspace for content-scheduler.
+Groundtruth data for content-scheduler

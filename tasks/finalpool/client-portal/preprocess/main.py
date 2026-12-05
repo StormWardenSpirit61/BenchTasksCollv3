@@ -1,2 +1,2 @@
-# Preprocessing script for client-portal
-print('Preprocessing completed for client-portal')
+# Preprocessing script
+print('Preprocessing completed')

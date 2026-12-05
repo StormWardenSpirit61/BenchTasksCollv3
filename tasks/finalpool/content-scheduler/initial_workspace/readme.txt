@@ -1,1 +1,1 @@
-Initial workspace for content-scheduler.
+Initial workspace for content-scheduler
