@@ -1,4 +1,4 @@
 # Agent System Prompt
 
 ## General Requirements
-Implement the customer-portal task in a complete, correct and well-structured way. Ensure all required files are present and the implementation runs successfully.
+Please complete the implementation for customer-portal in a beautiful way!

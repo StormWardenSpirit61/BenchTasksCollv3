@@ -1,1 +1,1 @@
-Groundtruth workspace for data-validator.
+Groundtruth data for data-validator

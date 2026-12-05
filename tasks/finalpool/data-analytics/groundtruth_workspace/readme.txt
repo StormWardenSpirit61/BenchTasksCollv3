@@ -1,1 +1,1 @@
-Groundtruth workspace for data-analytics.
+Groundtruth data for data-analytics

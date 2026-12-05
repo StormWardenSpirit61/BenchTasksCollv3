@@ -1,1 +1,1 @@
-Initial workspace for customer-portal.
+Initial workspace for customer-portal

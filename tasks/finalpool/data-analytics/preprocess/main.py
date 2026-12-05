@@ -1,2 +1,2 @@
-# Preprocessing script for data-analytics
-print('Preprocessing completed for data-analytics')
+# Preprocessing script
+print('Preprocessing completed')

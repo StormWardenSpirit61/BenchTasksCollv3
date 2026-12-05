@@ -1,1 +1,1 @@
-Groundtruth workspace for coupon-manager.
+Groundtruth data for coupon-manager

@@ -1,1 +1,1 @@
-Initial workspace for coupon-manager.
+Initial workspace for coupon-manager
